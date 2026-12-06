@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "monitoring": "active",
-  "checked_at": "2026-12-06T17:18:43+00:00",
+  "checked_at": "2026-12-06T23:29:04+00:00",
   "checks": [
     {
       "name": "SYNTRA Website",
       "path": "/",
       "status": "up",
       "http_status": 200,
-      "response_ms": 83
+      "response_ms": 51
     },
     {
       "name": "Project Hub",
@@ -22,14 +22,14 @@
       "path": "/updates/",
       "status": "up",
       "http_status": 200,
-      "response_ms": 61
+      "response_ms": 174
     },
     {
       "name": "Changelog",
       "path": "/changelog/",
       "status": "up",
       "http_status": 200,
-      "response_ms": 24
+      "response_ms": 41
     }
   ],
   "history": []
