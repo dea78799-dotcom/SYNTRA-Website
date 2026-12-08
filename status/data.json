@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "monitoring": "active",
-  "checked_at": "2026-12-08T04:41:58+00:00",
+  "checked_at": "2026-12-08T16:03:30+00:00",
   "checks": [
     {
       "name": "SYNTRA Website",
@@ -15,21 +15,21 @@
       "path": "/projects/",
       "status": "up",
       "http_status": 200,
-      "response_ms": 135
+      "response_ms": 111
     },
     {
       "name": "Public Updates",
       "path": "/updates/",
       "status": "up",
       "http_status": 200,
-      "response_ms": 370
+      "response_ms": 128
     },
     {
       "name": "Changelog",
       "path": "/changelog/",
       "status": "up",
       "http_status": 200,
-      "response_ms": 136
+      "response_ms": 122
     }
   ],
   "history": []
